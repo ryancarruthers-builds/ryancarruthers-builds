@@ -38,7 +38,7 @@ I write about all of it on LinkedIn. In 2026 I made 20+ YouTube videos for Supad
 
 ### Before this
 
-- **Built Supademo's YouTube strategy for AI search.** Google's AI Overviews had stopped citing our website, so I bet on video. I made 20+ videos answering the questions buyers ask right before they choose a tool. AI Overviews went from citing one of them in 4% of answers to 29%. By October, Google cited one of our videos on 91 of the 118 buyer questions we tracked. Our website? 16.
+- **Built Supademo's YouTube strategy for AI search,** growing Google AI Overview citations of our videos from 4% to 29% of answers in six months.
 - **Led Instrumentl's Insight Reports.** Eleven research reports, built on proprietary grant data and an expert council.
 - **Grew Together Software's organic traffic 5x.** It became their biggest acquisition channel.
 - **Built Acadium's SEO program** and cut its dependence on paid ads.
