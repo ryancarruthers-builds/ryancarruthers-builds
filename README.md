@@ -2,32 +2,13 @@
 
 <h1>Hi, I'm Ryan 👋</h1>
 
-**Growth marketer for B2B SaaS startups** ($2M–$20M ARR).
+**Growth marketer for B2B SaaS startups** ($2M–$20M ARR). Doing growth at [Venn](https://www.venn.ca/).
 
-I work on SEO and AEO. Content too, and the GTM plumbing behind it. More and more of that work runs through AI agents I build myself, and each one ends up here as a Claude Code skill.
-
-I write about all of it on LinkedIn. In 2026 I made 20+ YouTube videos for Supademo with one goal: get cited in Google's AI answers. My own channel is just getting started, so begin with [How SaaS Companies Are Growing Without SEO](https://www.youtube.com/watch?v=WKF4tR8g9d4).
+I work on SEO and AEO. More and more of that work runs through AI agents I build myself, and each one ends up here as a Claude Code skill.
 
 ---
 
-### Currently
-
-- Doing growth at [Venn](https://www.venn.ca/).
-- Turning every marketing job I do twice into a skill. Lately: on-page SEO and LinkedIn hooks.
-- Making YouTube videos on how SaaS companies grow now that Google sends fewer clicks.
-
----
-
-### On SEO and AEO
-
-- [What 20+ YouTube videos in 2026 taught me about YouTube for software companies](https://www.linkedin.com/posts/ryancarruthers7_for-most-of-2026-i-was-all-in-on-youtube-activity-7539417445485223936-p30Q)
-- [How we chose which YouTube videos to make once organic traffic plateaued](https://www.linkedin.com/posts/ryancarruthers7_our-organic-traffic-plateaued-this-year-activity-7483974706824441856--HS0)
-- [The worst feeling in AEO: being cited when AI recommends your competitor](https://www.linkedin.com/posts/ryancarruthers7_the-worst-feeling-when-tracking-aeogeo-is-activity-7500171578123497472-k2_r)
-- [SEO from 2018 to now, and six channels to replace it](https://www.linkedin.com/posts/ryancarruthers7_2018-post-blogs-on-google-about-your-software-activity-7521550000896798720-SwLx)
-
----
-
-### Things I've built
+### What I've built
 
 - **[aeo-agent-toolkit](https://github.com/ryancarruthers-builds/aeo-agent-toolkit):** get your brand cited in AI answers, and described correctly when it is. Seven skills and an agent for ChatGPT, Perplexity and Google.
 - **[seo-content-toolkit](https://github.com/ryancarruthers-builds/seo-content-toolkit):** "optimize for SEO" isn't a brief. These skills measure what Google ranks for a keyword, then write and audit pages to hit those numbers.
@@ -36,7 +17,19 @@ I write about all of it on LinkedIn. In 2026 I made 20+ YouTube videos for Supad
 
 ---
 
-### Before this
+### How I think about growth
+
+Mostly: what replaces Google now that it sends fewer clicks.
+
+- [What 20+ YouTube videos in 2026 taught me about YouTube for software companies](https://www.linkedin.com/posts/ryancarruthers7_for-most-of-2026-i-was-all-in-on-youtube-activity-7539417445485223936-p30Q)
+- [How we chose which YouTube videos to make once organic traffic plateaued](https://www.linkedin.com/posts/ryancarruthers7_our-organic-traffic-plateaued-this-year-activity-7483974706824441856--HS0)
+- [The worst feeling in AEO: being cited when AI recommends your competitor](https://www.linkedin.com/posts/ryancarruthers7_the-worst-feeling-when-tracking-aeogeo-is-activity-7500171578123497472-k2_r)
+- [SEO from 2018 to now, and six channels to replace it](https://www.linkedin.com/posts/ryancarruthers7_2018-post-blogs-on-google-about-your-software-activity-7521550000896798720-SwLx)
+- ▶ [How SaaS Companies Are Growing Without SEO](https://www.youtube.com/watch?v=WKF4tR8g9d4) (YouTube)
+
+---
+
+### Results
 
 - **Built Supademo's AI search program from scratch,** getting the brand's videos cited on 77% of the buyer questions we tracked in Google's AI answers.
 - **Led Instrumentl's Insight Reports.** Eleven research reports, built on proprietary grant data and an expert council.
