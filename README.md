@@ -12,7 +12,7 @@ I write about all of it on LinkedIn. In 2026 I made 20+ YouTube videos for Supad
 
 ### Currently
 
-- Joining [Venn](https://venn.ca) in January to work on growth.
+- Doing growth at [Venn](https://venn.ca).
 - Turning every marketing job I do twice into a skill. Lately: on-page SEO and LinkedIn hooks.
 - Making YouTube videos on how SaaS companies grow now that Google sends fewer clicks.
 
