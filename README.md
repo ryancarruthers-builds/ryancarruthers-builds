@@ -11,9 +11,9 @@ I work on SEO and AEO. More and more of that work runs through AI agents I build
 ### What I've built
 
 - **[aeo-agent-toolkit](https://github.com/ryancarruthers-builds/aeo-agent-toolkit):** get your brand cited in AI answers, and described correctly when it is. Seven skills and an agent for ChatGPT, Perplexity and Google.
-- **[seo-content-toolkit](https://github.com/ryancarruthers-builds/seo-content-toolkit):** "optimize for SEO" isn't a brief. These skills measure what Google ranks for a keyword, then write and audit pages to hit those numbers.
+- **[seo-content-toolkit](https://github.com/ryancarruthers-builds/seo-content-toolkit):** "optimize for SEO" isn't a brief. These skills measure what Google ranks for a keyword, then write and audit pages to hit those numbers. They also plan internal links in both directions, and sort link-exchange requests into the few worth answering.
 - **[linkedin-hook-writer](https://github.com/ryancarruthers-builds/linkedin-hook-writer):** writes the first lines of a LinkedIn post. A script checks every hook before you see it.
-- **[yt-channel-analyzer](https://github.com/ryancarruthers-builds/yt-channel-analyzer):** point it at a YouTube creator. It turns their top videos into a skill that writes scripts in their voice.
+- **[youtube-growth-toolkit](https://github.com/ryancarruthers-builds/youtube-growth-toolkit):** three skills for YouTube. One finds what a channel's best Shorts have in common. One turns a creator's top videos into a skill that writes in their voice. The third writes titles, descriptions and chapters built for search and AI answers.
 
 ---
 
