@@ -1,23 +1,44 @@
-### Hi, I'm Ryan 👋
+<h1>Hi, I'm Ryan 👋</h1>
 
-I'm a growth marketer for B2B SaaS startups, usually between $2M and $20M ARR. I work on SEO and AEO, content, community and GTM infrastructure, and more and more of that work runs through AI agents I build myself.
+**Growth marketer for B2B SaaS startups** ($2M–$20M ARR). SEO, AEO, content and GTM infrastructure, and more and more of it runs through AI agents I build myself.
 
-This is where I keep them: Claude Code skills and agents that take a manual, judgement-heavy marketing job and turn it into a repeatable workflow. Scripts do the counting, agents do the reading, and a person makes the calls.
+I make videos on how SaaS companies actually grow on [YouTube](https://www.youtube.com/@ryancarruthers736). [Start with this one](https://www.youtube.com/watch?v=WKF4tR8g9d4). Everything I build to do the work ends up here as Claude Code skills: scripts do the counting, agents do the reading, and a person makes the calls.
 
-**Projects**
+<a href="https://www.youtube.com/watch?v=WKF4tR8g9d4"><img width="480" alt="How SaaS Companies Are Growing Without SEO" src="https://i.ytimg.com/vi/WKF4tR8g9d4/hqdefault.jpg" /></a>
 
-- **[aeo-agent-toolkit](https://github.com/ryancarruthers-builds/aeo-agent-toolkit):** seven skills and an agent for answer engine optimization. They find the pages ChatGPT, Perplexity and Google's AI answers cite, draft exact-edit emails to the publishers, work out which sections of a comparison page AI copies, and measure AI visibility against a locked baseline.
-- **[seo-content-toolkit](https://github.com/ryancarruthers-builds/seo-content-toolkit):** four skills for on-page SEO that write the rules into the prompt. They measure what Google ranks for a keyword (length, term ranges, page type, schema), write pages to those targets and audit them with a script, and turn keyword lists into page plans.
-- **[linkedin-hook-writer](https://github.com/ryancarruthers-builds/linkedin-hook-writer):** writes the first lines of a LinkedIn post, the part readers see before "...more". It finds the strongest hook buried in a draft, writes options in four formats with hard character limits, and checks each one with a script before you see it.
-- **[yt-channel-analyzer](https://github.com/ryancarruthers-builds/yt-channel-analyzer):** turns any YouTube creator's top videos into a reusable script-writing skill that captures their voice.
+---
 
-**What I've previously worked on**
+### Currently
 
-- Built Supademo's AEO program: a locked baseline for how often AI answers name the brand, monthly grading of what they get wrong, and publisher outreach and page rewrites to fix it, most of it run through the agents above.
+- Joining [Venn](https://venn.ca) in January to work on growth
+- Turning every manual marketing job I do twice into a skill, most recently on-page SEO and LinkedIn hooks
+- Making YouTube videos on SaaS growth without the usual playbook
+
+---
+
+### Things I've built
+
+- **[aeo-agent-toolkit](https://github.com/ryancarruthers-builds/aeo-agent-toolkit):** get your brand cited and described correctly in ChatGPT, Perplexity and Google's AI answers. Seven skills and an agent.
+- **[seo-content-toolkit](https://github.com/ryancarruthers-builds/seo-content-toolkit):** measure what Google ranks for a keyword, then write and audit pages to those numbers instead of "optimize for SEO".
+- **[linkedin-hook-writer](https://github.com/ryancarruthers-builds/linkedin-hook-writer):** the first lines of a LinkedIn post, in four formats, with a script that checks every hook before you see it.
+- **[yt-channel-analyzer](https://github.com/ryancarruthers-builds/yt-channel-analyzer):** turn any YouTube creator's top videos into a script-writing skill in their voice.
+
+---
+
+### Before this
+
+- Built Supademo's AEO program: a locked baseline for how often AI answers name the brand, monthly grading of what they get wrong, and outreach and page rewrites to fix it.
 - Led Instrumentl's Insight Reports: 11 research reports built on proprietary grant data and an expert council.
-- Scaled organic traffic, Together Software's biggest acquisition channel, 5x.
+- Scaled organic traffic 5x, making it Together Software's biggest acquisition channel.
 - Built the SEO program that cut Acadium's dependence on paid ads.
 
-**Find me**
+---
 
-[ryancarruthers.com](https://ryancarruthers.com) · [LinkedIn](https://www.linkedin.com/in/ryancarruthers7/) · [Book a chat](https://calendly.com/ryancarr678/chat)
+<p>
+  <a href="https://ryancarruthers.com"><img src="https://img.shields.io/badge/ryancarruthers.com-0A66C2?style=flat" /></a>
+  <a href="https://www.linkedin.com/in/ryancarruthers7/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=flat" /></a>
+  <a href="https://www.youtube.com/@ryancarruthers736"><img src="https://img.shields.io/badge/YouTube-FF0000?logo=youtube&logoColor=white&style=flat" /></a>
+  <a href="https://calendly.com/ryancarr678/chat"><img src="https://img.shields.io/badge/Book_a_chat-181717?style=flat" /></a>
+</p>
+
+<img width="100%" alt="Ryan peeking over a wall: I build growth systems for lean B2B SaaS." src="assets/cover.png" />
