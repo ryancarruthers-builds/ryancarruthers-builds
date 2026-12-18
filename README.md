@@ -2,9 +2,11 @@
 
 <h1>Hi, I'm Ryan 👋</h1>
 
-**Growth marketer for B2B SaaS startups** ($2M–$20M ARR). SEO, AEO, content and GTM infrastructure, and more and more of it runs through AI agents I build myself.
+**Growth marketer for B2B SaaS startups** ($2M–$20M ARR).
 
-I write about SEO and AEO on LinkedIn, and in 2026 I made 20+ YouTube videos for Supademo to win citations in Google's AI answers. On my own channel, start with [How SaaS Companies Are Growing Without SEO](https://www.youtube.com/watch?v=WKF4tR8g9d4). Everything I build to do the work ends up here as Claude Code skills: scripts do the counting, agents do the reading, and a person makes the calls.
+I work on SEO and AEO. Content too, and the GTM plumbing behind it. More and more of that work runs through AI agents I build myself, and each one ends up here as a Claude Code skill.
+
+I write about all of it on LinkedIn. In 2026 I made 20+ YouTube videos for Supademo with one goal: get cited in Google's AI answers. My own channel is just getting started, so begin with [How SaaS Companies Are Growing Without SEO](https://www.youtube.com/watch?v=WKF4tR8g9d4).
 
 ---
 
