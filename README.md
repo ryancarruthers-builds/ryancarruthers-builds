@@ -1,10 +1,10 @@
+<img width="100%" alt="Ryan peeking over a wall: I build growth systems for lean B2B SaaS." src="assets/cover.png" />
+
 <h1>Hi, I'm Ryan 👋</h1>
 
 **Growth marketer for B2B SaaS startups** ($2M–$20M ARR). SEO, AEO, content and GTM infrastructure, and more and more of it runs through AI agents I build myself.
 
 I make videos on how SaaS companies actually grow on [YouTube](https://www.youtube.com/@ryancarruthers736). [Start with this one](https://www.youtube.com/watch?v=WKF4tR8g9d4). Everything I build to do the work ends up here as Claude Code skills: scripts do the counting, agents do the reading, and a person makes the calls.
-
-<a href="https://www.youtube.com/watch?v=WKF4tR8g9d4"><img width="480" alt="How SaaS Companies Are Growing Without SEO" src="https://i.ytimg.com/vi/WKF4tR8g9d4/hqdefault.jpg" /></a>
 
 ---
 
@@ -40,5 +40,3 @@ I make videos on how SaaS companies actually grow on [YouTube](https://www.youtu
   <a href="https://www.youtube.com/@ryancarruthers736"><img src="https://img.shields.io/badge/YouTube-FF0000?logo=youtube&logoColor=white&style=flat" /></a>
   <a href="https://calendly.com/ryancarr678/chat"><img src="https://img.shields.io/badge/Book_a_chat-181717?style=flat" /></a>
 </p>
-
-<img width="100%" alt="Ryan peeking over a wall: I build growth systems for lean B2B SaaS." src="assets/cover.png" />
