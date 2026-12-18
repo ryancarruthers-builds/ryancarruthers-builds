@@ -12,9 +12,9 @@ I write about all of it on LinkedIn. In 2026 I made 20+ YouTube videos for Supad
 
 ### Currently
 
-- Joining [Venn](https://venn.ca) in January to work on growth
-- Turning every manual marketing job I do twice into a skill, most recently on-page SEO and LinkedIn hooks
-- Making YouTube videos on SaaS growth without the usual playbook
+- Joining [Venn](https://venn.ca) in January to work on growth.
+- Turning every marketing job I do twice into a skill. Lately: on-page SEO and LinkedIn hooks.
+- Making YouTube videos on how SaaS companies grow now that Google sends fewer clicks.
 
 ---
 
@@ -29,19 +29,19 @@ I write about all of it on LinkedIn. In 2026 I made 20+ YouTube videos for Supad
 
 ### Things I've built
 
-- **[aeo-agent-toolkit](https://github.com/ryancarruthers-builds/aeo-agent-toolkit):** get your brand cited and described correctly in ChatGPT, Perplexity and Google's AI answers. Seven skills and an agent.
-- **[seo-content-toolkit](https://github.com/ryancarruthers-builds/seo-content-toolkit):** measure what Google ranks for a keyword, then write and audit pages to those numbers instead of "optimize for SEO".
-- **[linkedin-hook-writer](https://github.com/ryancarruthers-builds/linkedin-hook-writer):** the first lines of a LinkedIn post, in four formats, with a script that checks every hook before you see it.
-- **[yt-channel-analyzer](https://github.com/ryancarruthers-builds/yt-channel-analyzer):** turn any YouTube creator's top videos into a script-writing skill in their voice.
+- **[aeo-agent-toolkit](https://github.com/ryancarruthers-builds/aeo-agent-toolkit):** get your brand cited in AI answers, and described correctly when it is. Seven skills and an agent for ChatGPT, Perplexity and Google.
+- **[seo-content-toolkit](https://github.com/ryancarruthers-builds/seo-content-toolkit):** "optimize for SEO" isn't a brief. These skills measure what Google ranks for a keyword, then write and audit pages to hit those numbers.
+- **[linkedin-hook-writer](https://github.com/ryancarruthers-builds/linkedin-hook-writer):** writes the first lines of a LinkedIn post. A script checks every hook before you see it.
+- **[yt-channel-analyzer](https://github.com/ryancarruthers-builds/yt-channel-analyzer):** point it at a YouTube creator. It turns their top videos into a skill that writes scripts in their voice.
 
 ---
 
 ### Before this
 
-- Built Supademo's AEO program: a locked baseline for how often AI answers name the brand, monthly grading of what they get wrong, and outreach and page rewrites to fix it.
-- Led Instrumentl's Insight Reports: 11 research reports built on proprietary grant data and an expert council.
-- Scaled organic traffic 5x, making it Together Software's biggest acquisition channel.
-- Built the SEO program that cut Acadium's dependence on paid ads.
+- **Built Supademo's YouTube strategy for AI search.** Google's AI Overviews had stopped citing our website, so I bet on video. I made 20+ videos answering the questions buyers ask right before they choose a tool. AI Overviews went from citing one of them in 4% of answers to 29%. By October, Google cited one of our videos on 91 of the 118 buyer questions we tracked. Our website? 16.
+- **Led Instrumentl's Insight Reports.** Eleven research reports, built on proprietary grant data and an expert council.
+- **Grew Together Software's organic traffic 5x.** It became their biggest acquisition channel.
+- **Built Acadium's SEO program** and cut its dependence on paid ads.
 
 ---
 
