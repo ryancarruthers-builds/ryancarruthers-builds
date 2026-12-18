@@ -4,7 +4,7 @@
 
 **Growth marketer for B2B SaaS startups** ($2M–$20M ARR). SEO, AEO, content and GTM infrastructure, and more and more of it runs through AI agents I build myself.
 
-I make videos on how SaaS companies actually grow on [YouTube](https://www.youtube.com/@ryancarruthers736). [Start with this one](https://www.youtube.com/watch?v=WKF4tR8g9d4). Everything I build to do the work ends up here as Claude Code skills: scripts do the counting, agents do the reading, and a person makes the calls.
+I write about SEO and AEO on LinkedIn, and in 2026 I made 20+ YouTube videos for Supademo to win citations in Google's AI answers. On my own channel, start with [How SaaS Companies Are Growing Without SEO](https://www.youtube.com/watch?v=WKF4tR8g9d4). Everything I build to do the work ends up here as Claude Code skills: scripts do the counting, agents do the reading, and a person makes the calls.
 
 ---
 
@@ -13,6 +13,15 @@ I make videos on how SaaS companies actually grow on [YouTube](https://www.youtu
 - Joining [Venn](https://venn.ca) in January to work on growth
 - Turning every manual marketing job I do twice into a skill, most recently on-page SEO and LinkedIn hooks
 - Making YouTube videos on SaaS growth without the usual playbook
+
+---
+
+### On SEO and AEO
+
+- [What 20+ YouTube videos in 2026 taught me about YouTube for software companies](https://www.linkedin.com/posts/ryancarruthers7_for-most-of-2026-i-was-all-in-on-youtube-activity-7539417445485223936-p30Q)
+- [How we chose which YouTube videos to make once organic traffic plateaued](https://www.linkedin.com/posts/ryancarruthers7_our-organic-traffic-plateaued-this-year-activity-7483974706824441856--HS0)
+- [The worst feeling in AEO: being cited when AI recommends your competitor](https://www.linkedin.com/posts/ryancarruthers7_the-worst-feeling-when-tracking-aeogeo-is-activity-7500171578123497472-k2_r)
+- [SEO from 2018 to now, and six channels to replace it](https://www.linkedin.com/posts/ryancarruthers7_2018-post-blogs-on-google-about-your-software-activity-7521550000896798720-SwLx)
 
 ---
 
